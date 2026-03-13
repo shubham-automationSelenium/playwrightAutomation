@@ -1,0 +1,54 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "email": "dummyusername@supportpay.com",
+            "password": "Test@123",
+            "role": "test_user",
+            "status": "invalid"
+        },
+        {
+            "id": 2,
+            "email": "validuser@supportpay.com",
+            "password": "ValidPass@123",
+            "role": "valid_user",
+            "status": "active"
+        },
+        {
+            "id": 3,
+            "email": "emailnotregistrations@supportpay.com",
+            "password": "Test@123",
+            "role": "unregistered_user",
+            "status": "not_registered"
+        },
+        {
+            "id": 4,
+            "email": "dad20@supportpay.com",
+            "password": "WrongPassword123",
+            "role": "valid_user_wrong_password",
+            "status": "active"
+        },
+        {
+            "id": 5,
+            "email": "dad133+subscription@supportpay.com",
+            "password": "Test@123",
+            "role": "subscription_test_user",
+            "status": "active",
+            "familyName": "Specific for subscription"
+        },
+        {
+            "id": 6,
+            "email": "dad20@supportpay.com",
+            "password": "Test@123",
+            "role": "merchant_test_user",
+            "status": "active",
+            "familyName": "Automation Family"
+        }
+    ],
+    "expectedErrors": {
+        "userNotFound": "No user was found with that email address.",
+        "emailLinkedToFamily": "Your email address has been linked to a family. Click Create an account above to register.",
+        "incorrectPassword": "Your password was incorrect. Please try again.",
+        "accountLocked": "User locked for 24 hours. Please try after 24 hours."
+    }
+}

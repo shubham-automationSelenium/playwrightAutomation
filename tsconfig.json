@@ -1,0 +1,58 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "commonjs",
+        "lib": [
+            "ES2020"
+        ],
+        "outDir": "./dist",
+        "rootDir": ".",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "resolveJsonModule": true,
+        "moduleResolution": "node",
+        "baseUrl": ".",
+        "paths": {
+            "@pages/*": [
+                "src/pages/*"
+            ],
+            "@modules/*": [
+                "src/modules/*"
+            ],
+            "@tests/*": [
+                "src/tests/*"
+            ],
+            "@api/*": [
+                "src/api/*"
+            ],
+            "@utils/*": [
+                "src/utils/*"
+            ],
+            "@fixtures/*": [
+                "src/fixtures/*"
+            ],
+            "@config/*": [
+                "src/config/*"
+            ],
+            "@testdata/*": [
+                "src/testdata/*"
+            ]
+        },
+        "types": [
+            "node",
+            "@playwright/test"
+        ]
+    },
+    "include": [
+        "src/**/*",
+        "playwright.config.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "playwright-report",
+        "test-results"
+    ]
+}
